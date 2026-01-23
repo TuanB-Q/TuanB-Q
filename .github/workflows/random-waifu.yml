@@ -1,0 +1,34 @@
+name: Random Waifu Collector
+
+on:
+  schedule:
+    - cron: '0 22 * * *' # Chạy lúc 10h đêm mỗi ngày (để ngắm trước khi ngủ)
+  workflow_dispatch:      # Cho phép bấm chạy ngay lập tức
+
+permissions:
+  contents: write
+
+jobs:
+  update-waifu:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Get Waifu & Update README
+        run: |
+          # 1. Lấy link ảnh từ API (Thể loại: waifu)
+          IMG_URL=$(curl -s https://api.waifu.pics/sfw/waifu | jq -r '.url')
+          
+          echo "Found waifu: $IMG_URL"
+
+          # 2. Thay thế ảnh vào giữa 2 thẻ comment (Dùng Perl cho mạnh và không lỗi)
+          # Code này sẽ tìm chỗ và chèn ảnh vào đó
+          perl -i -0777 -pe "s/.*?/\n<div align='center'><img src='\$IMG_URL' height='400' style='border-radius: 10px;'><\/div>\n/s" README.md
+
+      - name: Commit Changes
+        # Dùng action xịn này để tự động lưu, không lo lỗi conflict
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "New waifu collected for Tuan-NaFish 💕 [skip ci]"
+          branch: main
