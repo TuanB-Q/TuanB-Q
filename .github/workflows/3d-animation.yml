@@ -1,0 +1,44 @@
+name: 3D Animation Profile
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # Chạy 6h tối mỗi ngày
+  workflow_dispatch:      # Cho phép bấm chạy ngay lập tức
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: Generate 3D Animation
+    steps:
+      - uses: actions/checkout@v4
+
+      # Bước tạo ảnh 3D
+      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      # Bước lưu và đẩy lên (đã thêm lệnh chống lỗi xung đột)
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          
+          # Thêm folder chứa ảnh 3D vào git
+          git add -A .
+          
+          # Kiểm tra xem có gì mới không
+          if [[ -n $(git status -s) ]]; then
+            git commit -m "Update 3D animation 🌈 [skip ci]"
+            
+            # Kéo code mới về để tránh lỗi "exit code 1"
+            git pull --rebase origin main
+            
+            # Đẩy lên
+            git push origin HEAD:main
+          else
+            echo "Không có gì thay đổi."
+          fi
