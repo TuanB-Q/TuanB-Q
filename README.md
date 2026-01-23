@@ -1,3 +1,14 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/output/github-snake.svg">
+  <img alt="github snake animation" src="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/output/github-snake.svg">
+</picture>
+
+
+
+
+
+
 # 💫 About Me:
 I turn coffee into code and errors into lessons (eventually).<br>Professional Chat-gpter. Sometimes I write code, too.<br>It works on my machine.<br>Born to sleep, forced to work.<br>Life status: Currently holding it together with one bobby pin.
 
@@ -11,10 +22,3 @@ I turn coffee into code and errors into lessons (eventually).<br>Professional Ch
 
 
 
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/output/github-snake.svg">
-  <img alt="github snake animation" src="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/output/github-snake.svg">
-</picture>
