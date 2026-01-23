@@ -6,7 +6,11 @@
 
 
 
-
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Hello%2C+I'm+Tuan-NaFish;I+Code+SAP+%26+Flutter;Goddess+of+Victory%3A+Nikke+Player;Lu%C3%B4n+t%C3%ACm+t%C3%B2i+c%C3%A1i+m%E1%BB%9Bi" alt="Typing SVG" />
+  </a>
+</div>
 
 
 # 💫 About Me:
