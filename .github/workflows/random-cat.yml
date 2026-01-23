@@ -1,0 +1,21 @@
+name: Random Cat Picture
+
+on:
+  schedule:
+    - cron: '0 9 * * *' # 9h sáng mỗi ngày
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cat-job:
+    runs-on: ubuntu-latest
+    name: Fetch random cat
+    steps:
+      - uses: actions/checkout@v3
+      - name: Cat fetcher
+        # Sử dụng script có sẵn để lấy ảnh từ TheCatAPI
+        uses: cbrgm/readme-cat-action@v1
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
