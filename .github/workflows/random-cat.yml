@@ -2,9 +2,10 @@ name: Random Cat Picture
 
 on:
   schedule:
-    - cron: '0 9 * * *' # Chạy lúc 9h sáng mỗi ngày
-  workflow_dispatch:      # Cho phép bấm chạy thủ công
+    - cron: '0 9 * * *' # Chạy lúc 9h sáng hàng ngày
+  workflow_dispatch:      # Cho phép chạy thủ công để test
 
+# Cấp quyền ghi để bot có thể sửa file
 permissions:
   contents: write
 
@@ -17,11 +18,11 @@ jobs:
 
       - name: Fetch Cat & Update README
         run: |
-          # Lấy link ảnh
+          # 1. Lấy link ảnh mèo
           CAT_URL=$(curl -s https://api.thecatapi.com/v1/images/search | jq -r '.[0].url')
           echo "Meow! Found a cat: $CAT_URL"
           
-          # Sửa file README
+          # 2. Thay thế ảnh vào giữa 2 thẻ comment trong README
           sed -i '//,//c\\n<img src="'"$CAT_URL"'" width="400" />\n' README.md
 
       - name: Commit & Push changes
@@ -29,12 +30,15 @@ jobs:
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           
+          # Kiểm tra xem file có thay đổi không
           if [[ -n $(git status -s) ]]; then
             git add README.md
             git commit -m "Update daily cat picture 🐱 [skip ci]"
             
-            # --- DÒNG QUAN TRỌNG ĐÃ SỬA ---
-            # Đẩy code thẳng vào nhánh main
+            # --- QUAN TRỌNG: Kéo code mới về trước khi đẩy để tránh lỗi ---
+            git pull --rebase origin main
+            
+            # Đẩy code lên nhánh main
             git push origin HEAD:main
           else
             echo "No changes to commit."
