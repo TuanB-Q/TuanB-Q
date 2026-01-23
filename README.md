@@ -8,10 +8,9 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Hello%2C+I'm+Tuan-NaFish;I+Code+SAP+%26+Flutter;Goddess+of+Victory%3A+Nikke+Player;Lu%C3%B4n+t%C3%ACm+t%C3%B2i+c%C3%A1i+m%E1%BB%9Bi" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Hello,+I'm+Tuan-NaFish;I'm+a+noob+coder;I+love+sleeping;Going+to+marry+my+waifu+in+the+future" alt="Typing SVG" />
   </a>
 </div>
-
 
 # 💫 About Me:
 I turn coffee into code and errors into lessons (eventually).<br>Professional Chat-gpter. Sometimes I write code, too.<br>It works on my machine.<br>Born to sleep, forced to work.<br>Life status: Currently holding it together with one bobby pin.
