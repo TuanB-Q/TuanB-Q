@@ -8,7 +8,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Hello,+I'm+Tuan-NaFish;I'm+a+noob+coder;I+love+sleeping;Going+to+marry+my+waifu+in+the+future" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Hello,+I'm+Tuan-NaFish;I'm+a+noob+coder;I+love+sleeping;Wanna+marry+my+waifu+in+the+future" alt="Typing SVG" />
   </a>
 </div>
 
