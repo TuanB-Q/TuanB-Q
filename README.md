@@ -9,7 +9,15 @@
 
 
 
-## 🌸 Waifu của ngày hôm nay
+<div align="center">
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="400" />
+</div>
+
+
+
+
+
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Tuan-NaFish&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Noob%20Coder%20%7C%20Ngủ%20nhiều%20hơn%20Code&descAlignY=55&descAlign=60)
 
 
 
