@@ -74,12 +74,3 @@ I turn coffee into code and errors into lessons (eventually).<br>Professional Ch
 
 
 
-<div align="center">
-  <h3>📊 Chỉ số nhân vật</h3>
-  <img src="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/main/profile-summary-card-output/default/0-profile-details.svg" width="800">
-  <br>
-  <img src="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/main/profile-summary-card-output/default/1-repos-per-language.svg" width="400">
-  <img src="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/main/profile-summary-card-output/default/2-most-commit-language.svg" width="400">
-</div>
-
-
