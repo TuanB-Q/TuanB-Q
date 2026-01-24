@@ -16,8 +16,21 @@
 
 
 
+<h3 align="center">🎧 Thinking about you (code) </h3>
+<div align="center">
+  <img src="https://media.giphy.com/media/f0CBUVvtl2dgc/giphy.gif" width="400" style="border-radius: 10px;" />
+</div>
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Tuan-NaFish&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Noob%20Coder%20%7C%20Ngủ%20nhiều%20hơn%20Code&descAlignY=55&descAlign=60)
+
+
+<h3 align="center">💙 Where's the bug?</h3>
+<div align="center">
+  <img src="https://media.giphy.com/media/vRHKYJFbMNapxHnp6x/giphy.gif" width="450" style="border-radius: 15px;" />
+</div>
+
+
+
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Tuan-NaFish&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Noob%20Coder%20%7C%20Dreaming%20in%20code%2C%20but%20actually%20sleeping&descAlignY=55&descAlign=60)
 
 
 
