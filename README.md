@@ -7,16 +7,6 @@
 </picture>
 
 
-<h3 align="center">🚀 Impostor 3D Model</h3>
-
-<div align="center">
-  <a href="https://github.com/Tuan-NaFish/Tuan-NaFish/blob/main/among_us_character.glb">
-    <img src="https://media.giphy.com/media/RtdRhc7TxBxB0YAsK6/giphy.gif" width="300" style="border-radius: 20px; border: 4px solid #7289da;" alt="Click to view 3D" />
-    <br><br>
-    <img src="https://img.shields.io/badge/👁️%20BẤM%20VÀO%20ĐỂ%20XOAY%20360%C2%B0-red?style=for-the-badge&logo=blender&logoColor=white" />
-  </a>
-  
-</div>
 
 <h3 align="center">😎 Hacking NASA (using HTML)</h3>
 <div align="center">
