@@ -57,7 +57,7 @@ I turn coffee into code and errors into lessons (eventually).<br>Professional Ch
   </picture>
 </div>
 
-
+<!--
 <div align="center">
   <h3>-.-</h3>
   <img src="https://raw.githubusercontent.com/TuanB-Q/TuanB-Q/main/profile-summary-card-output/default/0-profile-details.svg" width="800">
@@ -65,3 +65,4 @@ I turn coffee into code and errors into lessons (eventually).<br>Professional Ch
   <img src="https://raw.githubusercontent.com/TuanB-Q/TuanB-Q/main/profile-summary-card-output/default/1-repos-per-language.svg" width="400">
   <img src="https://raw.githubusercontent.com/TuanB-Q/TuanB-Q/main/profile-summary-card-output/default/2-most-commit-language.svg" width="400">
 </div>
+-->
