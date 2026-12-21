@@ -1,9 +1,9 @@
 
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/output/github-snake.svg">
-  <img alt="github snake animation" src="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuanB-Q/TuanB-Q/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuanB-Q/TuanB-Q/output/github-snake.svg">
+  <img alt="github snake animation" src="https://raw.githubusercontent.com/TuanB-Q/TuanB-Q/output/github-snake.svg">
 </picture>
 
 
@@ -27,7 +27,7 @@
 </div>
 
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Tuan-NaFish&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Noob%20Coder%20%7C%20Dreaming%20in%20code%2C%20but%20actually%20sleeping&descAlignY=55&descAlign=60)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=TuanB-Q&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Noob%20Coder%20%7C%20Dreaming%20in%20code%2C%20but%20actually%20sleeping&descAlignY=55&descAlign=60)
 
 
 
@@ -51,17 +51,17 @@ I turn coffee into code and errors into lessons (eventually).<br>Professional Ch
 <h2 align="center">🥸 My lowkey stat</h2>
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/main/profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/main/profile-3d-contrib/profile-green-animate.svg" />
-    <img alt="3D Contribution" src="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/main/profile-3d-contrib/profile-green-animate.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuanB-Q/TuanB-Q/main/profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuanB-Q/TuanB-Q/main/profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D Contribution" src="https://raw.githubusercontent.com/TuanB-Q/TuanB-Q/main/profile-3d-contrib/profile-green-animate.svg" />
   </picture>
 </div>
 
 
 <div align="center">
   <h3>-.-</h3>
-  <img src="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/main/profile-summary-card-output/default/0-profile-details.svg" width="800">
+  <img src="https://raw.githubusercontent.com/TuanB-Q/TuanB-Q/main/profile-summary-card-output/default/0-profile-details.svg" width="800">
   <br>
-  <img src="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/main/profile-summary-card-output/default/1-repos-per-language.svg" width="400">
-  <img src="https://raw.githubusercontent.com/Tuan-NaFish/Tuan-NaFish/main/profile-summary-card-output/default/2-most-commit-language.svg" width="400">
+  <img src="https://raw.githubusercontent.com/TuanB-Q/TuanB-Q/main/profile-summary-card-output/default/1-repos-per-language.svg" width="400">
+  <img src="https://raw.githubusercontent.com/TuanB-Q/TuanB-Q/main/profile-summary-card-output/default/2-most-commit-language.svg" width="400">
 </div>
